@@ -212,7 +212,7 @@ def render_state(step, bits):
     print()
     print(f"{C}M (Multiplicand){N}: {format_bin(step['M'], bits)}  ({twos_to_int(step['M'], bits)})")
     print(f"{C}A (Accumulator) {N}: {format_bin(step['A'], bits)}  ({twos_to_int(step['A'], bits)})")
-    print(f"{C}Q (Multiplier)   {N}: {format_bin(step['Q'], bits)}  ({twos_to_int(step['Q'], bits)})")
+    print(f"{C}Q (Multiplier)  {N}: {format_bin(step['Q'], bits)}  ({twos_to_int(step['Q'], bits)})")
     print(f"{C}Q-1             {N}: {step['Q-1']}")
     print()
     print(B + "-" * width + N)
