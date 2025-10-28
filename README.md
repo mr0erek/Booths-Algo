@@ -9,5 +9,5 @@ Simlulation of Booth's Multiplication algorithm
 ```
 
 > [!NOTE]
-> **Needed `git` pre-installed, if not than check docs on [*Git installation*](https://git-scm.com/install/)**
-> **; for Windows I recommend to use `powershell`**
+> **Needed `git` and `python3` to be pre-installed in your system, if not than check docs on [*Git installation*](https://git-scm.com/install/) and [*Python Installation*](https://www.python.org/downloads/)**
+> **; for Windows I recommend to use `powershell` instead of `cmd`.**
